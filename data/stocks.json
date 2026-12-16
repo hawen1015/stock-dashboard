@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-16 04:50",
+  "last_updated": "2026-12-16 20:00",
   "stocks": [
     {
       "code": "2330",
       "name": "台積電",
       "sector": "科技",
-      "price": 2015.0,
+      "price": 2020.0,
       "pe": 20.7,
-      "pb": 7.47,
+      "pb": 7.49,
       "roe": 41.9,
       "roe_history": [
         31.7,
@@ -35,9 +35,9 @@
       "code": "2059",
       "name": "川湖科技",
       "sector": "科技",
-      "price": 5550.0,
-      "pe": 22.4,
-      "pb": 11.63,
+      "price": 5650.0,
+      "pe": 21.6,
+      "pb": 11.84,
       "roe": 73.7,
       "roe_history": [
         35.1,
@@ -48,7 +48,7 @@
       "div_yield": 0.92,
       "div_years": 19,
       "payout_ratio": 19.5,
-      "eps": 248.08,
+      "eps": 261.06,
       "score": 3,
       "reasons": [
         "負債比合理",
@@ -65,9 +65,9 @@
       "code": "2891",
       "name": "中信金",
       "sector": "金融",
-      "price": 54.5,
+      "price": 54.6,
       "pe": 13.4,
-      "pb": 1.53,
+      "pb": 1.54,
       "roe": 16.3,
       "roe_history": [
         15.6,
@@ -97,9 +97,9 @@
       "code": "2886",
       "name": "兆豐金",
       "sector": "金融",
-      "price": 46.5,
-      "pe": 19.8,
-      "pb": 1.69,
+      "price": 47.0,
+      "pe": 20.0,
+      "pb": 1.71,
       "roe": 10.0,
       "roe_history": [
         8.9,
@@ -126,9 +126,9 @@
       "code": "2912",
       "name": "統一超商",
       "sector": "消費",
-      "price": 202.0,
+      "price": 202.5,
       "pe": 18.1,
-      "pb": 4.74,
+      "pb": 4.75,
       "roe": 26.3,
       "roe_history": [
         26.3,
