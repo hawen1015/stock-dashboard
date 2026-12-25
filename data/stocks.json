@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 17:24",
+  "last_updated": "2026-12-25 17:18",
   "stocks": [
     {
       "code": "2330",
@@ -15,7 +15,7 @@
         24.8,
         34.2
       ],
-      "div_yield": 1.26,
+      "div_yield": 1.23,
       "div_years": 23,
       "payout_ratio": 24.6,
       "eps": 97.47,
@@ -45,7 +45,7 @@
         16.5,
         25.9
       ],
-      "div_yield": 0.98,
+      "div_yield": 0.92,
       "div_years": 19,
       "payout_ratio": 19.5,
       "eps": 261.06,
@@ -75,7 +75,7 @@
         12.7,
         8.5
       ],
-      "div_yield": 4.53,
+      "div_yield": 4.43,
       "div_years": 19,
       "payout_ratio": 48.5,
       "eps": 4.17,
@@ -83,12 +83,12 @@
       "reasons": [
         "負債比合理",
         "ROE 15.6%（歷史有波動）",
-        "殖利率 4.5%（配息 19 年）",
+        "殖利率 4.4%（配息 19 年）",
         "遠期P/E優於現在"
       ],
       "alerts": [
         "四層指標通過 4/4 層",
-        "殖利率 4.5% 達標"
+        "殖利率 4.4% 達標"
       ],
       "warnings": [],
       "has_alert": true
@@ -136,7 +136,7 @@
         28.0,
         25.5
       ],
-      "div_yield": 4.5,
+      "div_yield": 4.47,
       "div_years": 27,
       "payout_ratio": 80.9,
       "eps": 11.12,
